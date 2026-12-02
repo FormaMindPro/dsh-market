@@ -17,8 +17,7 @@
       },
       "icon": "icons/vibeforma.svg",
       "repository": {
-        "url": "https://github.com/FormaMindPro/vibeforma",
-        "directory": "project/extensions/dsh/vibeforma"
+        "url": "https://github.com/FormaMindPro/dsh-vibeforma"
       },
       "metadata": {
         "keywords": [
@@ -31,6 +30,16 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1796244000,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        },
         {
           "version": "1.0.0",
           "publishTimestamp": 1796156256,
