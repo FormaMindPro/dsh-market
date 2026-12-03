@@ -16,6 +16,7 @@
         "ru": "Локальная расшифровка речи для DeepSeek Harness: кнопка микрофона в чате и инструменты агента для аудио- и видеофайлов через приложение VibeForma на этой машине. Если VibeForma нет, мастер установки открывает штатное окно установщика (папка, модели и микрофон выбираются там), затем автоматически подключается по location.json и включает локальный API. Только Windows."
       },
       "icon": "icons/vibeforma.svg",
+      "homepage": "https://vibeforma.pro/",
       "repository": {
         "url": "https://github.com/FormaMindPro/dsh-vibeforma"
       },
